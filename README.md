@@ -196,11 +196,6 @@ client.on('disconnected', () => console.log('System disconnected'))
 client.on('reconnecting', () => console.log('Attempting reconnection...'))
 ```
 
-## Contributing
-
-Found a bug or want to contribute?
-Check out our [GitHub repository](https://github.com/bdsoha/vitrea-client) or open an issue.
-
 ## License
 
 MIT © [Dov Benyomin Sohacheski](https://github.com/bdsoha)
